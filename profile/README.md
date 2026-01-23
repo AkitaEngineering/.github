@@ -1,5 +1,7 @@
 # Akita Engineering
 
-Akita Engineering serves as Akita's dedicated hub for innovation, guiding the complete journey of the company's core software. This journey begins with thoughtful exploration into new technological frontiers, transitions into the careful design and development of robust, scalable software solutions, and culminates in the effective integration of these systems. 
+Akita Engineering develops resilient, low‑bandwidth communication tools and mesh‑network applications built for real‑world conditions. We focus on interoperability, reliability, and practical deployment—whether the link is constrained, intermittent, or barely there.
 
-The essential software crafted within Akita Engineering provides the foundation for Akita’s next-generation connectivity, enabling advanced capabilities and ensuring a resilient, forward-looking digital ecosystem for users.
+Our work spans file‑transfer protocols, mobile gateway nodes, ATAK integrations, and other field‑ready systems that support developers, researchers, and operators working at the edge of connectivity.
+
+We build software that keeps working when infrastructure doesn’t.
