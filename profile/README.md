@@ -1,11 +1,14 @@
 # Akita Engineering
 
-We build resilient communication infrastructure for edge networks, mesh systems, and bandwidth-constrained environments where traditional connectivity fails. Our software powers low-latency file transfer, mobile gateway nodes, ATAK integrations, and field-deployed systems designed for operators, researchers, and developers working at the frontiers of connectivity.
+Experimental systems and open-source software for the edge.
 
-We solve real problems in distributed networks, intermittent connectivity, and decentralized communications. Our technology stack addresses critical gaps in interoperability, reliability, and practical deployment across mobile, tactical, and remote operations.
+Akita Engineering is the advanced concepts and open-source engineering group within Akita Labs. We develop experimental software, protocols and infrastructure for edge networks, mesh systems and bandwidth-constrained environments where conventional connectivity becomes unreliable or unavailable.
 
-Whether you're working with constrained bandwidth, unreliable infrastructure, or no infrastructure at all, Akita Engineering delivers software built for the edge. We focus on what works in the field, not what looks good in documentation.
+Our work includes low-latency data transfer, mobile gateway nodes, resilient messaging, ATAK integrations, autonomous-system communications and field-deployed networking tools for developers, researchers and operators working at the limits of traditional infrastructure.
 
-Software that performs when connectivity doesn't.
+We focus on practical problems in distributed systems, intermittent connectivity and decentralized communications. Our projects are designed to improve interoperability, resilience and deployment across mobile, remote and infrastructure-limited environments.
 
+Akita Engineering is where early concepts are built, tested and refined. Some projects remain open-source research tools. Others become components, protocols or future technology platforms within Akita Labs.
+
+Software that performs when connectivity does not.
 
